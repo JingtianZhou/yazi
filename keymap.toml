@@ -33,9 +33,12 @@ on   = "O"
 run  = "plugin open-with-cmd"
 desc = "Open with command"
 
+
 [mgr]
 
 keymap = [
+    { on = "z", run = "plugin zoxide", desc = "Jump to a directory using zoxide" },
+    { on = "Z", run = "plugin fzf", desc = "Jump to a file/directory using fzf" },
 	{ on = "<Esc>", run = "escape",             desc = "Exit visual mode, clear selection, or cancel search" },
 	{ on = "<C-[>", run = "escape",             desc = "Exit visual mode, clear selection, or cancel search" },
 	{ on = "q",     run = "quit",               desc = "Quit the process" },
